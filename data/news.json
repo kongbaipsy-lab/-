@@ -1,0 +1,51 @@
+{
+  "lastUpdate": "2026-02-21T13:42:48.007110",
+  "count": 5,
+  "news": [
+    {
+      "id": 1,
+      "title": "AI in Mental Health: New Chatbot Shows Promise in Treating Anxiety",
+      "summary": "斯坦福大学研究人员开发了一种基于认知行为疗法的AI聊天机器人，用于治疗年轻成年人的焦虑症状。经过8周的随机对照试验，结果显示使用该聊天机器人的参与者焦虑症状评分（GAD-7）平均降低了40%。这项研究表明，AI聊天机器人可以成为治疗焦虑症的有力工具，为传统心理健康服务提供新的补充和支持。",
+      "url": "https://example.com/ai-chatbot-anxiety",
+      "source": "Science Daily",
+      "publishedAt": "2026-02-21",
+      "insights": "这项研究为心理健康从业者提供了新的思路，表明AI技术可以在治疗焦虑症方面发挥重要作用。从业者可以探索将AI聊天机器人作为辅助工具，帮助患者在传统治疗之外获得额外的支持和指导。同时，需要注意确保AI技术的安全性、有效性和伦理性，以避免对患者造成不利影响。"
+    },
+    {
+      "id": 2,
+      "title": "WHO Releases Guidelines on AI Use in Mental Healthcare",
+      "summary": "世界卫生组织（WHO）发布了首套关于人工智能在精神健康服务中的使用指导方针，强调保护患者隐私、算法透明度以及人类监督的重要性。该指导方针建议人工智能工具应辅助而不是取代人类的心理健康专业人员。",
+      "url": "https://example.com/who-ai-guidelines",
+      "source": "WHO",
+      "publishedAt": "2026-02-21",
+      "insights": "对于心理健康从业者来说，WHO的指导方针意味着在采用人工智能技术时必须谨慎，确保技术的使用透明、安全，并且始终保持人类专业判断的优先地位。"
+    },
+    {
+      "id": 3,
+      "title": "Machine Learning Model Predicts Depression Risk from Social Media Posts",
+      "summary": "研究人员开发了一种机器学习算法，可以通过分析社交媒体帖子的语言模式以85%的准确率预测抑郁症的早期迹象。该模型分析了来自10,000位用户的超过200万条帖子，发现了一些关键的语言模式，如使用第一人称代词、绝对词和负面情绪语言。研究人员强调了围绕隐私的伦理问题。",
+      "url": "https://example.com/ml-depression-prediction",
+      "source": "Nature Digital Medicine",
+      "publishedAt": "2026-02-21",
+      "insights": "这项研究对心理健康从业者具有重要意义，表明社交媒体数据可以成为预测和早期干预抑郁症的新工具。然而，研究人员也需要考虑数据隐私和伦理问题，以确保这种技术的应用是负责任和合乎道德的。"
+    },
+    {
+      "id": 4,
+      "title": "FDA Approves First AI-Powered Mental Health Diagnostic Tool",
+      "summary": "美国FDA首次批准了一款人工智能驱动的精神健康诊断工具，该工具通过分析说话模式、面部表情和语言标记等来帮助临床医生诊断抑郁症、焦虑症和创伤后心理压力综合征等精神健康状况。该工具被归类为二类医疗器械，需要临床医生的监督使用。",
+      "url": "https://example.com/fda-ai-approval",
+      "source": "FDA Press Release",
+      "publishedAt": "2026-02-21",
+      "insights": "这对心理健康从业者来说意味着诊断工具的革新，未来可能会更加依赖人工智能来辅助诊断，但同时也需要从业者掌握必要的技术技能和监督能力，以确保人工智能工具的有效性和安全性。"
+    },
+    {
+      "id": 5,
+      "title": "Study Finds AI Therapy Apps as Effective as Human Therapists for Mild Depression",
+      "summary": "一项发表在JAMA Psychiatry上的研究发现，AI治疗应用程序在治疗轻度抑郁症方面与人类治疗师一样有效。该研究分析了45项随机试验，涉及超过12,000名参与者，结果显示AI认知行为疗法（AI-CBT）在轻度抑郁症的治疗效果上不亚于传统的人类治疗，并且具有较低的成本和等待时间。然而，研究者指出，对于严重的抑郁症案例，AI治疗可能存在局限性。",
+      "url": "https://example.com/ai-vs-human-therapy",
+      "source": "JAMA Psychiatry",
+      "publishedAt": "2026-02-21",
+      "insights": "对于心理健康从业者来说，这一研究结果意味着AI技术可以成为传统治疗的一种补充，特别是在资源有限的情况下。同时，也提示从业者需要关注AI治疗的适用范围和局限性，确保患者能够获得最适合的治疗方式。"
+    }
+  ]
+}
